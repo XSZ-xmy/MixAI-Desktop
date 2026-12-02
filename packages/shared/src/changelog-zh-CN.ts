@@ -2,6 +2,11 @@ import type { ChangelogEntry } from "./changelog.js";
 
 export const zhCNEntries: ChangelogEntry[] = [
   {
+    version: "0.24.8",
+    date: "2026-12-02",
+    highlights: ["登录 MixAI，切换账号有权使用的聊天分组，并使用新的 MixAI 桌面图标。"],
+  },
+  {
     version: "0.24.7",
     date: "2026-11-30",
     highlights: ["已删除的 iAgent 专用令牌会在下次使用对应分组时自动补建。"],

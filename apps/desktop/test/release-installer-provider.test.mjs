@@ -12,7 +12,7 @@ register(new URL("./helpers/updater-module-stubs.mjs", import.meta.url));
 const { ReleaseInstallerProvider } = await import("../electron/main/release-installer-provider.ts");
 const { app } = await import("electron");
 
-const repository = "nbb2025/PI-Desktop";
+const repository = "XSZ-xmy/MixAI-Desktop";
 const tag = "v0.24.1";
 const names = {
   win32: "PI-Desktop-Setup-0.24.1.exe",

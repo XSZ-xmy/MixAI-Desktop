@@ -2,6 +2,11 @@ import type { ChangelogEntry } from "./changelog.js";
 
 export const trEntries: ChangelogEntry[] = [
   {
+    version: "0.24.8",
+    date: "2026-12-02",
+    highlights: ["MixAI hesabınızla oturum açın, yetkili sohbet grupları arasında geçiş yapın ve yeni MixAI masaüstü simgesini kullanın."],
+  },
+  {
     version: "0.24.7",
     date: "2026-11-30",
     highlights: ["PI-Desktop, silinen iAgent çalışma alanı anahtarını ilgili grubu bir sonraki kullanışınızda otomatik olarak yeniler."],

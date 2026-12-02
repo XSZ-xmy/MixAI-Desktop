@@ -94,7 +94,7 @@ test("configure, batch generate, edit a result, replace binding, clear; files su
   const unavailable = await call({ items: [{ prompt: "unset" }] });
   assert.equal(unavailable.errorCode, "IMAGE_NOT_CONFIGURED");
   assert.match(unavailable.content.message, /Settings > Models > Image generation model/);
-  assert.match(unavailable.content.message, /Call MCP image tools directly/);
+  assert.match(unavailable.content.message, /call an MCP image tool directly/);
   assert.equal(requests.length, 6);
   assert.equal(settings.defaultModelId, "chat");
 });

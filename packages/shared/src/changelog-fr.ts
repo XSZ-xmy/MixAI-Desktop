@@ -2,6 +2,11 @@ import type { ChangelogEntry } from "./changelog.js";
 
 export const frEntries: ChangelogEntry[] = [
   {
+    version: "0.24.8",
+    date: "2026-12-02",
+    highlights: ["Connectez-vous à MixAI, basculez entre les groupes de chat autorisés et découvrez la nouvelle icône MixAI."],
+  },
+  {
     version: "0.24.7",
     date: "2026-11-30",
     highlights: ["PI-Desktop recrée automatiquement une clé d’espace de travail iAgent supprimée à la prochaine utilisation de son groupe."],

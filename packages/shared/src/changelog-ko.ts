@@ -2,6 +2,11 @@ import type { ChangelogEntry } from "./changelog.js";
 
 export const koEntries: ChangelogEntry[] = [
   {
+    version: "0.24.8",
+    date: "2026-12-02",
+    highlights: ["MixAI에 로그인해 권한이 있는 채팅 그룹을 전환하고 새 MixAI 데스크톱 아이콘을 사용하세요."],
+  },
+  {
     version: "0.24.7",
     date: "2026-11-30",
     highlights: ["iAgent 작업 공간 키가 삭제되면 해당 그룹을 다음에 사용할 때 PI-Desktop이 자동으로 새 키를 만듭니다."],
