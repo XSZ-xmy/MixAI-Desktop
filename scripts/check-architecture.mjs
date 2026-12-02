@@ -92,7 +92,7 @@ function parseArgs() {
 
 function revisionExists(revision) {
   try {
-    git(["rev-parse", "--verify", revision]);
+    git(["rev-parse", "--verify", `${revision}^{commit}`]);
     return true;
   } catch {
     return false;
